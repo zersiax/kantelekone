@@ -1,0 +1,1478 @@
+{
+ "source": "29 Nov at 14-29.m4a",
+ "sampleRate": 48000,
+ "tuning": "A4=440 Hz, 12-TET",
+ "lever": "each lever raises every string of its note name by one semitone",
+ "strings": [
+  {
+   "index": 0,
+   "midi": 31,
+   "note": "G1",
+   "leverMidi": 32,
+   "leverNote": "G#1",
+   "naturals": [
+    "00_G1_rr1.mp3",
+    "00_G1_rr2.mp3",
+    "00_G1_rr3.mp3",
+    "00_G1_rr4.mp3"
+   ],
+   "levered": [
+    "00_G1_lever_Gs1_rr1.mp3",
+    "00_G1_lever_Gs1_rr2.mp3",
+    "00_G1_lever_Gs1_rr3.mp3",
+    "00_G1_lever_Gs1_rr4.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 39.595,
+     "measuredHz": 48.324,
+     "correctionCents": 24.0,
+     "sourcePeakDb": -14.7,
+     "seconds": 5.26
+    },
+    {
+     "sourceTime": 49.31,
+     "measuredHz": 48.293,
+     "correctionCents": 25.2,
+     "sourcePeakDb": -20.2,
+     "seconds": 4.46
+    },
+    {
+     "sourceTime": 23.715,
+     "measuredHz": 48.405,
+     "correctionCents": 21.1,
+     "sourcePeakDb": -24.8,
+     "seconds": 5.55
+    },
+    {
+     "sourceTime": 209.62,
+     "measuredHz": 48.511,
+     "correctionCents": 17.3,
+     "sourcePeakDb": -25.4,
+     "seconds": 4.79
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "midi": 33,
+   "note": "A1",
+   "leverMidi": 34,
+   "leverNote": "A#1",
+   "naturals": [
+    "01_A1_rr1.mp3",
+    "01_A1_rr2.mp3",
+    "01_A1_rr3.mp3",
+    "01_A1_rr4.mp3"
+   ],
+   "levered": [
+    "01_A1_lever_As1_rr1.mp3",
+    "01_A1_lever_As1_rr2.mp3",
+    "01_A1_lever_As1_rr3.mp3",
+    "01_A1_lever_As1_rr4.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 73.05,
+     "measuredHz": 54.515,
+     "correctionCents": 15.3,
+     "sourcePeakDb": -16.8,
+     "seconds": 5.46
+    },
+    {
+     "sourceTime": 57.45,
+     "measuredHz": 54.531,
+     "correctionCents": 14.8,
+     "sourcePeakDb": -18.8,
+     "seconds": 4.37
+    },
+    {
+     "sourceTime": 65.0,
+     "measuredHz": 54.524,
+     "correctionCents": 15.1,
+     "sourcePeakDb": -21.9,
+     "seconds": 4.38
+    },
+    {
+     "sourceTime": 196.235,
+     "measuredHz": 54.485,
+     "correctionCents": 16.3,
+     "sourcePeakDb": -23.0,
+     "seconds": 4.08
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "midi": 35,
+   "note": "B1",
+   "leverMidi": 36,
+   "leverNote": "C2",
+   "naturals": [
+    "02_B1_rr1.mp3",
+    "02_B1_rr2.mp3",
+    "02_B1_rr3.mp3",
+    "02_B1_rr4.mp3"
+   ],
+   "levered": [
+    "02_B1_lever_C2_rr1.mp3",
+    "02_B1_lever_C2_rr2.mp3",
+    "02_B1_lever_C2_rr3.mp3",
+    "02_B1_lever_C2_rr4.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 84.04,
+     "measuredHz": 60.421,
+     "correctionCents": 37.3,
+     "sourcePeakDb": -12.5,
+     "seconds": 4.98
+    },
+    {
+     "sourceTime": 99.82,
+     "measuredHz": 60.406,
+     "correctionCents": 37.7,
+     "sourcePeakDb": -15.3,
+     "seconds": 3.41
+    },
+    {
+     "sourceTime": 91.565,
+     "measuredHz": 60.315,
+     "correctionCents": 40.3,
+     "sourcePeakDb": -15.5,
+     "seconds": 8.04
+    },
+    {
+     "sourceTime": 188.04,
+     "measuredHz": 60.319,
+     "correctionCents": 40.2,
+     "sourcePeakDb": -25.1,
+     "seconds": 6.99
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "midi": 36,
+   "note": "C2",
+   "leverMidi": 37,
+   "leverNote": "C#2",
+   "naturals": [
+    "03_C2_rr1.mp3",
+    "03_C2_rr2.mp3"
+   ],
+   "levered": [
+    "03_C2_lever_Cs2_rr1.mp3",
+    "03_C2_lever_Cs2_rr2.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 110.115,
+     "measuredHz": 64.588,
+     "correctionCents": 21.8,
+     "sourcePeakDb": -15.2,
+     "seconds": 8.38
+    },
+    {
+     "sourceTime": 104.1,
+     "measuredHz": 64.558,
+     "correctionCents": 22.6,
+     "sourcePeakDb": -16.5,
+     "seconds": 5.28
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "midi": 38,
+   "note": "D2",
+   "leverMidi": 39,
+   "leverNote": "D#2",
+   "naturals": [
+    "04_D2_rr1.mp3",
+    "04_D2_rr2.mp3",
+    "04_D2_rr3.mp3",
+    "04_D2_rr4.mp3"
+   ],
+   "levered": [
+    "04_D2_lever_Ds2_rr1.mp3",
+    "04_D2_lever_Ds2_rr2.mp3",
+    "04_D2_lever_Ds2_rr3.mp3",
+    "04_D2_lever_Ds2_rr4.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 122.475,
+     "measuredHz": 72.719,
+     "correctionCents": 16.5,
+     "sourcePeakDb": -12.9,
+     "seconds": 8.2
+    },
+    {
+     "sourceTime": 142.33,
+     "measuredHz": 72.589,
+     "correctionCents": 19.6,
+     "sourcePeakDb": -17.9,
+     "seconds": 6.75
+    },
+    {
+     "sourceTime": 215.825,
+     "measuredHz": 72.573,
+     "correctionCents": 20.0,
+     "sourcePeakDb": -21.7,
+     "seconds": 6.31
+    },
+    {
+     "sourceTime": 222.525,
+     "measuredHz": 72.588,
+     "correctionCents": 19.6,
+     "sourcePeakDb": -24.2,
+     "seconds": 4.86
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "midi": 40,
+   "note": "E2",
+   "leverMidi": 41,
+   "leverNote": "F2",
+   "naturals": [
+    "05_E2_rr1.mp3",
+    "05_E2_rr2.mp3",
+    "05_E2_rr3.mp3",
+    "05_E2_rr4.mp3"
+   ],
+   "levered": [
+    "05_E2_lever_F2_rr1.mp3",
+    "05_E2_lever_F2_rr2.mp3",
+    "05_E2_lever_F2_rr3.mp3",
+    "05_E2_lever_F2_rr4.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 149.785,
+     "measuredHz": 81.986,
+     "correctionCents": 8.9,
+     "sourcePeakDb": -13.5,
+     "seconds": 7.51
+    },
+    {
+     "sourceTime": 228.335,
+     "measuredHz": 81.897,
+     "correctionCents": 10.7,
+     "sourcePeakDb": -19.7,
+     "seconds": 8.02
+    },
+    {
+     "sourceTime": 157.765,
+     "measuredHz": 81.763,
+     "correctionCents": 13.6,
+     "sourcePeakDb": -29.2,
+     "seconds": 5.23
+    },
+    {
+     "sourceTime": 239.215,
+     "measuredHz": 81.814,
+     "correctionCents": 12.5,
+     "sourcePeakDb": -30.8,
+     "seconds": 3.0
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "midi": 41,
+   "note": "F2",
+   "leverMidi": 42,
+   "leverNote": "F#2",
+   "naturals": [
+    "06_F2_rr1.mp3",
+    "06_F2_rr2.mp3"
+   ],
+   "levered": [
+    "06_F2_lever_Fs2_rr1.mp3",
+    "06_F2_lever_Fs2_rr2.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 252.635,
+     "measuredHz": 86.595,
+     "correctionCents": 14.2,
+     "sourcePeakDb": -23.4,
+     "seconds": 7.9
+    },
+    {
+     "sourceTime": 262.695,
+     "measuredHz": 86.643,
+     "correctionCents": 13.2,
+     "sourcePeakDb": -29.4,
+     "seconds": 3.22
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "midi": 43,
+   "note": "G2",
+   "leverMidi": 44,
+   "leverNote": "G#2",
+   "naturals": [
+    "07_G2_rr1.mp3"
+   ],
+   "levered": [
+    "07_G2_lever_Gs2_rr1.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 277.54,
+     "measuredHz": 97.527,
+     "correctionCents": 8.4,
+     "sourcePeakDb": -20.4,
+     "seconds": 6.94
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "midi": 45,
+   "note": "A2",
+   "leverMidi": 46,
+   "leverNote": "A#2",
+   "naturals": [
+    "08_A2_rr1.mp3",
+    "08_A2_rr2.mp3"
+   ],
+   "levered": [
+    "08_A2_lever_As2_rr1.mp3",
+    "08_A2_lever_As2_rr2.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 288.955,
+     "measuredHz": 108.714,
+     "correctionCents": 20.4,
+     "sourcePeakDb": -22.4,
+     "seconds": 7.47
+    },
+    {
+     "sourceTime": 296.94,
+     "measuredHz": 108.61,
+     "correctionCents": 22.0,
+     "sourcePeakDb": -28.7,
+     "seconds": 3.09
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "midi": 47,
+   "note": "B2",
+   "leverMidi": 48,
+   "leverNote": "C3",
+   "naturals": [
+    "09_B2_rr1.mp3",
+    "09_B2_rr2.mp3",
+    "09_B2_rr3.mp3"
+   ],
+   "levered": [
+    "09_B2_lever_C3_rr1.mp3",
+    "09_B2_lever_C3_rr2.mp3",
+    "09_B2_lever_C3_rr3.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 309.34,
+     "measuredHz": 122.693,
+     "correctionCents": 10.9,
+     "sourcePeakDb": -17.0,
+     "seconds": 7.3
+    },
+    {
+     "sourceTime": 301.92,
+     "measuredHz": 122.727,
+     "correctionCents": 10.5,
+     "sourcePeakDb": -20.4,
+     "seconds": 6.67
+    },
+    {
+     "sourceTime": 317.83,
+     "measuredHz": 122.522,
+     "correctionCents": 13.3,
+     "sourcePeakDb": -28.1,
+     "seconds": 6.49
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "midi": 48,
+   "note": "C3",
+   "leverMidi": 49,
+   "leverNote": "C#3",
+   "naturals": [
+    "10_C3_rr1.mp3",
+    "10_C3_rr2.mp3",
+    "10_C3_rr3.mp3"
+   ],
+   "levered": [
+    "10_C3_lever_Cs3_rr1.mp3",
+    "10_C3_lever_Cs3_rr2.mp3",
+    "10_C3_lever_Cs3_rr3.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 342.015,
+     "measuredHz": 129.664,
+     "correctionCents": 15.3,
+     "sourcePeakDb": -12.4,
+     "seconds": 7.18
+    },
+    {
+     "sourceTime": 334.325,
+     "measuredHz": 129.272,
+     "correctionCents": 20.5,
+     "sourcePeakDb": -26.4,
+     "seconds": 7.16
+    },
+    {
+     "sourceTime": 326.215,
+     "measuredHz": 129.262,
+     "correctionCents": 20.7,
+     "sourcePeakDb": -27.1,
+     "seconds": 7.16
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "midi": 50,
+   "note": "D3",
+   "leverMidi": 51,
+   "leverNote": "D#3",
+   "naturals": [
+    "11_D3_rr1.mp3",
+    "11_D3_rr2.mp3",
+    "11_D3_rr3.mp3"
+   ],
+   "levered": [
+    "11_D3_lever_Ds3_rr1.mp3",
+    "11_D3_lever_Ds3_rr2.mp3",
+    "11_D3_lever_Ds3_rr3.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 366.005,
+     "measuredHz": 146.357,
+     "correctionCents": 5.6,
+     "sourcePeakDb": -16.6,
+     "seconds": 7.02
+    },
+    {
+     "sourceTime": 351.09,
+     "measuredHz": 146.253,
+     "correctionCents": 6.8,
+     "sourcePeakDb": -25.1,
+     "seconds": 7.01
+    },
+    {
+     "sourceTime": 359.4,
+     "measuredHz": 146.258,
+     "correctionCents": 6.8,
+     "sourcePeakDb": -26.3,
+     "seconds": 6.55
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "midi": 52,
+   "note": "E3",
+   "leverMidi": 53,
+   "leverNote": "F3",
+   "naturals": [
+    "12_E3_rr1.mp3",
+    "12_E3_rr2.mp3",
+    "12_E3_rr3.mp3"
+   ],
+   "levered": [
+    "12_E3_lever_F3_rr1.mp3",
+    "12_E3_lever_F3_rr2.mp3",
+    "12_E3_lever_F3_rr3.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 376.405,
+     "measuredHz": 164.512,
+     "correctionCents": 3.2,
+     "sourcePeakDb": -24.6,
+     "seconds": 6.82
+    },
+    {
+     "sourceTime": 386.275,
+     "measuredHz": 164.532,
+     "correctionCents": 3.0,
+     "sourcePeakDb": -26.4,
+     "seconds": 3.28
+    },
+    {
+     "sourceTime": 393.085,
+     "measuredHz": 164.569,
+     "correctionCents": 2.6,
+     "sourcePeakDb": -28.1,
+     "seconds": 6.82
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "midi": 53,
+   "note": "F3",
+   "leverMidi": 54,
+   "leverNote": "F#3",
+   "naturals": [
+    "13_F3_rr1.mp3",
+    "13_F3_rr2.mp3",
+    "13_F3_rr3.mp3"
+   ],
+   "levered": [
+    "13_F3_lever_Fs3_rr1.mp3",
+    "13_F3_lever_Fs3_rr2.mp3",
+    "13_F3_lever_Fs3_rr3.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 403.445,
+     "measuredHz": 173.542,
+     "correctionCents": 10.7,
+     "sourcePeakDb": -18.1,
+     "seconds": 6.69
+    },
+    {
+     "sourceTime": 419.815,
+     "measuredHz": 173.385,
+     "correctionCents": 12.2,
+     "sourcePeakDb": -24.7,
+     "seconds": 5.58
+    },
+    {
+     "sourceTime": 412.355,
+     "measuredHz": 173.414,
+     "correctionCents": 11.9,
+     "sourcePeakDb": -28.3,
+     "seconds": 6.68
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "midi": 55,
+   "note": "G3",
+   "leverMidi": 56,
+   "leverNote": "G#3",
+   "naturals": [
+    "14_G3_rr1.mp3",
+    "14_G3_rr2.mp3"
+   ],
+   "levered": [
+    "14_G3_lever_Gs3_rr1.mp3",
+    "14_G3_lever_Gs3_rr2.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 434.395,
+     "measuredHz": 195.34,
+     "correctionCents": 5.8,
+     "sourcePeakDb": -18.1,
+     "seconds": 6.5
+    },
+    {
+     "sourceTime": 426.875,
+     "measuredHz": 195.445,
+     "correctionCents": 4.9,
+     "sourcePeakDb": -18.5,
+     "seconds": 5.27
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "midi": 57,
+   "note": "A3",
+   "leverMidi": 58,
+   "leverNote": "A#3",
+   "naturals": [
+    "15_A3_rr1.mp3",
+    "15_A3_rr2.mp3",
+    "15_A3_rr3.mp3"
+   ],
+   "levered": [
+    "15_A3_lever_As3_rr1.mp3",
+    "15_A3_lever_As3_rr2.mp3",
+    "15_A3_lever_As3_rr3.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 457.145,
+     "measuredHz": 219.007,
+     "correctionCents": 7.8,
+     "sourcePeakDb": -14.3,
+     "seconds": 5.81
+    },
+    {
+     "sourceTime": 467.72,
+     "measuredHz": 218.958,
+     "correctionCents": 8.2,
+     "sourcePeakDb": -18.2,
+     "seconds": 4.15
+    },
+    {
+     "sourceTime": 463.045,
+     "measuredHz": 218.869,
+     "correctionCents": 8.9,
+     "sourcePeakDb": -21.7,
+     "seconds": 4.56
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "midi": 59,
+   "note": "B3",
+   "leverMidi": 60,
+   "leverNote": "C4",
+   "naturals": [
+    "16_B3_rr1.mp3",
+    "16_B3_rr2.mp3",
+    "16_B3_rr3.mp3"
+   ],
+   "levered": [
+    "16_B3_lever_C4_rr1.mp3",
+    "16_B3_lever_C4_rr2.mp3",
+    "16_B3_lever_C4_rr3.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 472.39,
+     "measuredHz": 245.889,
+     "correctionCents": 7.4,
+     "sourcePeakDb": -23.6,
+     "seconds": 3.57
+    },
+    {
+     "sourceTime": 477.255,
+     "measuredHz": 246.066,
+     "correctionCents": 6.2,
+     "sourcePeakDb": -28.8,
+     "seconds": 3.34
+    },
+    {
+     "sourceTime": 488.235,
+     "measuredHz": 246.018,
+     "correctionCents": 6.5,
+     "sourcePeakDb": -29.3,
+     "seconds": 3.93
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "midi": 60,
+   "note": "C4",
+   "leverMidi": 61,
+   "leverNote": "C#4",
+   "naturals": [
+    "17_C4_rr1.mp3",
+    "17_C4_rr2.mp3",
+    "17_C4_rr3.mp3",
+    "17_C4_rr4.mp3"
+   ],
+   "levered": [
+    "17_C4_lever_Cs4_rr1.mp3",
+    "17_C4_lever_Cs4_rr2.mp3",
+    "17_C4_lever_Cs4_rr3.mp3",
+    "17_C4_lever_Cs4_rr4.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 532.51,
+     "measuredHz": 257.558,
+     "correctionCents": 27.1,
+     "sourcePeakDb": -18.7,
+     "seconds": 5.07
+    },
+    {
+     "sourceTime": 495.68,
+     "measuredHz": 257.733,
+     "correctionCents": 26.0,
+     "sourcePeakDb": -22.2,
+     "seconds": 5.17
+    },
+    {
+     "sourceTime": 509.145,
+     "measuredHz": 257.957,
+     "correctionCents": 24.4,
+     "sourcePeakDb": -22.5,
+     "seconds": 5.92
+    },
+    {
+     "sourceTime": 502.88,
+     "measuredHz": 257.584,
+     "correctionCents": 27.0,
+     "sourcePeakDb": -26.9,
+     "seconds": 5.06
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "midi": 62,
+   "note": "D4",
+   "leverMidi": 63,
+   "leverNote": "D#4",
+   "naturals": [
+    "18_D4_rr1.mp3",
+    "18_D4_rr2.mp3"
+   ],
+   "levered": [
+    "18_D4_lever_Ds4_rr1.mp3",
+    "18_D4_lever_Ds4_rr2.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 538.88,
+     "measuredHz": 291.12,
+     "correctionCents": 15.1,
+     "sourcePeakDb": -11.0,
+     "seconds": 4.73
+    },
+    {
+     "sourceTime": 550.66,
+     "measuredHz": 291.043,
+     "correctionCents": 15.5,
+     "sourcePeakDb": -15.4,
+     "seconds": 4.25
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "midi": 64,
+   "note": "E4",
+   "leverMidi": 65,
+   "leverNote": "F4",
+   "naturals": [
+    "19_E4_rr1.mp3",
+    "19_E4_rr2.mp3",
+    "19_E4_rr3.mp3"
+   ],
+   "levered": [
+    "19_E4_lever_F4_rr1.mp3",
+    "19_E4_lever_F4_rr2.mp3",
+    "19_E4_lever_F4_rr3.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 565.315,
+     "measuredHz": 328.196,
+     "correctionCents": 7.5,
+     "sourcePeakDb": -23.1,
+     "seconds": 4.36
+    },
+    {
+     "sourceTime": 569.95,
+     "measuredHz": 328.18,
+     "correctionCents": 7.6,
+     "sourcePeakDb": -24.6,
+     "seconds": 5.65
+    },
+    {
+     "sourceTime": 585.155,
+     "measuredHz": 328.482,
+     "correctionCents": 6.0,
+     "sourcePeakDb": -30.3,
+     "seconds": 3.5
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "midi": 65,
+   "note": "F4",
+   "leverMidi": 66,
+   "leverNote": "F#4",
+   "naturals": [
+    "20_F4_rr1.mp3",
+    "20_F4_rr2.mp3"
+   ],
+   "levered": [
+    "20_F4_lever_Fs4_rr1.mp3",
+    "20_F4_lever_Fs4_rr2.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 602.415,
+     "measuredHz": 344.877,
+     "correctionCents": 21.7,
+     "sourcePeakDb": -26.8,
+     "seconds": 3.86
+    },
+    {
+     "sourceTime": 595.305,
+     "measuredHz": 344.934,
+     "correctionCents": 21.4,
+     "sourcePeakDb": -28.3,
+     "seconds": 3.73
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "midi": 67,
+   "note": "G4",
+   "leverMidi": 68,
+   "leverNote": "G#4",
+   "naturals": [
+    "21_G4_rr1.mp3",
+    "21_G4_rr2.mp3",
+    "21_G4_rr3.mp3"
+   ],
+   "levered": [
+    "21_G4_lever_Gs4_rr1.mp3",
+    "21_G4_lever_Gs4_rr2.mp3",
+    "21_G4_lever_Gs4_rr3.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 607.515,
+     "measuredHz": 387.217,
+     "correctionCents": 21.2,
+     "sourcePeakDb": -22.5,
+     "seconds": 5.35
+    },
+    {
+     "sourceTime": 613.96,
+     "measuredHz": 387.186,
+     "correctionCents": 21.4,
+     "sourcePeakDb": -23.4,
+     "seconds": 3.59
+    },
+    {
+     "sourceTime": 618.71,
+     "measuredHz": 387.155,
+     "correctionCents": 21.5,
+     "sourcePeakDb": -24.5,
+     "seconds": 3.51
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "midi": 69,
+   "note": "A4",
+   "leverMidi": 70,
+   "leverNote": "A#4",
+   "naturals": [
+    "22_A4_rr1.mp3",
+    "22_A4_rr2.mp3",
+    "22_A4_rr3.mp3"
+   ],
+   "levered": [
+    "22_A4_lever_As4_rr1.mp3",
+    "22_A4_lever_As4_rr2.mp3",
+    "22_A4_lever_As4_rr3.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 623.66,
+     "measuredHz": 439.635,
+     "correctionCents": 1.4,
+     "sourcePeakDb": -20.0,
+     "seconds": 4.04
+    },
+    {
+     "sourceTime": 628.905,
+     "measuredHz": 439.074,
+     "correctionCents": 3.6,
+     "sourcePeakDb": -26.6,
+     "seconds": 3.16
+    },
+    {
+     "sourceTime": 634.055,
+     "measuredHz": 437.305,
+     "correctionCents": 10.6,
+     "sourcePeakDb": -32.8,
+     "seconds": 1.78
+    }
+   ]
+  },
+  {
+   "index": 23,
+   "midi": 71,
+   "note": "B4",
+   "leverMidi": 72,
+   "leverNote": "C5",
+   "naturals": [
+    "23_B4_rr1.mp3",
+    "23_B4_rr2.mp3"
+   ],
+   "levered": [
+    "23_B4_lever_C5_rr1.mp3",
+    "23_B4_lever_C5_rr2.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 645.015,
+     "measuredHz": 491.521,
+     "correctionCents": 8.3,
+     "sourcePeakDb": -30.5,
+     "seconds": 2.85
+    },
+    {
+     "sourceTime": 641.185,
+     "measuredHz": 493.09,
+     "correctionCents": 2.8,
+     "sourcePeakDb": -32.9,
+     "seconds": 3.17
+    }
+   ]
+  },
+  {
+   "index": 24,
+   "midi": 72,
+   "note": "C5",
+   "leverMidi": 73,
+   "leverNote": "C#5",
+   "naturals": [
+    "24_C5_rr1.mp3",
+    "24_C5_rr2.mp3",
+    "24_C5_rr3.mp3",
+    "24_C5_rr4.mp3"
+   ],
+   "levered": [
+    "24_C5_lever_Cs5_rr1.mp3",
+    "24_C5_lever_Cs5_rr2.mp3",
+    "24_C5_lever_Cs5_rr3.mp3",
+    "24_C5_lever_Cs5_rr4.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 661.96,
+     "measuredHz": 516.113,
+     "correctionCents": 23.8,
+     "sourcePeakDb": -20.3,
+     "seconds": 3.53
+    },
+    {
+     "sourceTime": 666.795,
+     "measuredHz": 518.187,
+     "correctionCents": 16.8,
+     "sourcePeakDb": -27.2,
+     "seconds": 3.73
+    },
+    {
+     "sourceTime": 658.795,
+     "measuredHz": 518.672,
+     "correctionCents": 15.2,
+     "sourcePeakDb": -30.3,
+     "seconds": 3.11
+    },
+    {
+     "sourceTime": 656.97,
+     "measuredHz": 516.386,
+     "correctionCents": 22.9,
+     "sourcePeakDb": -18.1,
+     "seconds": 1.78
+    }
+   ]
+  },
+  {
+   "index": 25,
+   "midi": 74,
+   "note": "D5",
+   "leverMidi": 75,
+   "leverNote": "D#5",
+   "naturals": [
+    "25_D5_rr1.mp3",
+    "25_D5_rr2.mp3"
+   ],
+   "levered": [
+    "25_D5_lever_Ds5_rr1.mp3",
+    "25_D5_lever_Ds5_rr2.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 673.92,
+     "measuredHz": 578.13,
+     "correctionCents": 27.3,
+     "sourcePeakDb": -16.6,
+     "seconds": 4.47
+    },
+    {
+     "sourceTime": 686.74,
+     "measuredHz": 577.484,
+     "correctionCents": 29.3,
+     "sourcePeakDb": -29.2,
+     "seconds": 3.36
+    }
+   ]
+  },
+  {
+   "index": 26,
+   "midi": 76,
+   "note": "E5",
+   "leverMidi": 77,
+   "leverNote": "F5",
+   "naturals": [
+    "26_E5_rr1.mp3",
+    "26_E5_rr2.mp3"
+   ],
+   "levered": [
+    "26_E5_lever_F5_rr1.mp3",
+    "26_E5_lever_F5_rr2.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 680.805,
+     "measuredHz": 650.841,
+     "correctionCents": 22.2,
+     "sourcePeakDb": -17.1,
+     "seconds": 4.08
+    },
+    {
+     "sourceTime": 693.515,
+     "measuredHz": 650.931,
+     "correctionCents": 22.0,
+     "sourcePeakDb": -19.4,
+     "seconds": 3.6
+    }
+   ]
+  },
+  {
+   "index": 27,
+   "midi": 77,
+   "note": "F5",
+   "leverMidi": 78,
+   "leverNote": "F#5",
+   "naturals": [
+    "27_F5_rr1.mp3",
+    "27_F5_rr2.mp3",
+    "27_F5_rr3.mp3"
+   ],
+   "levered": [
+    "27_F5_lever_Fs5_rr1.mp3",
+    "27_F5_lever_Fs5_rr2.mp3",
+    "27_F5_lever_Fs5_rr3.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 700.37,
+     "measuredHz": 689.06,
+     "correctionCents": 23.4,
+     "sourcePeakDb": -25.5,
+     "seconds": 4.18
+    },
+    {
+     "sourceTime": 709.7,
+     "measuredHz": 688.44,
+     "correctionCents": 25.0,
+     "sourcePeakDb": -26.7,
+     "seconds": 3.1
+    },
+    {
+     "sourceTime": 707.44,
+     "measuredHz": 688.548,
+     "correctionCents": 24.7,
+     "sourcePeakDb": -24.1,
+     "seconds": 2.2
+    }
+   ]
+  },
+  {
+   "index": 28,
+   "midi": 79,
+   "note": "G5",
+   "leverMidi": 80,
+   "leverNote": "G#5",
+   "naturals": [
+    "28_G5_rr1.mp3",
+    "28_G5_rr2.mp3",
+    "28_G5_rr3.mp3",
+    "28_G5_rr4.mp3"
+   ],
+   "levered": [
+    "28_G5_lever_Gs5_rr1.mp3",
+    "28_G5_lever_Gs5_rr2.mp3",
+    "28_G5_lever_Gs5_rr3.mp3",
+    "28_G5_lever_Gs5_rr4.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 769.535,
+     "measuredHz": 774.051,
+     "correctionCents": 22.1,
+     "sourcePeakDb": -17.2,
+     "seconds": 2.47
+    },
+    {
+     "sourceTime": 788.88,
+     "measuredHz": 773.279,
+     "correctionCents": 23.8,
+     "sourcePeakDb": -18.7,
+     "seconds": 2.06
+    },
+    {
+     "sourceTime": 783.445,
+     "measuredHz": 773.071,
+     "correctionCents": 24.3,
+     "sourcePeakDb": -18.7,
+     "seconds": 3.0
+    },
+    {
+     "sourceTime": 717.055,
+     "measuredHz": 773.937,
+     "correctionCents": 22.3,
+     "sourcePeakDb": -20.4,
+     "seconds": 4.2
+    }
+   ]
+  },
+  {
+   "index": 29,
+   "midi": 81,
+   "note": "A5",
+   "leverMidi": 82,
+   "leverNote": "A#5",
+   "naturals": [
+    "29_A5_rr1.mp3",
+    "29_A5_rr2.mp3"
+   ],
+   "levered": [
+    "29_A5_lever_As5_rr1.mp3",
+    "29_A5_lever_As5_rr2.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 793.28,
+     "measuredHz": 870.714,
+     "correctionCents": 18.4,
+     "sourcePeakDb": -20.5,
+     "seconds": 3.89
+    },
+    {
+     "sourceTime": 801.355,
+     "measuredHz": 870.285,
+     "correctionCents": 19.2,
+     "sourcePeakDb": -20.9,
+     "seconds": 4.05
+    }
+   ]
+  },
+  {
+   "index": 30,
+   "midi": 83,
+   "note": "B5",
+   "leverMidi": 84,
+   "leverNote": "C6",
+   "naturals": [
+    "30_B5_rr1.mp3",
+    "30_B5_rr2.mp3"
+   ],
+   "levered": [
+    "30_B5_lever_C6_rr1.mp3",
+    "30_B5_lever_C6_rr2.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 805.48,
+     "measuredHz": 975.723,
+     "correctionCents": 21.2,
+     "sourcePeakDb": -27.0,
+     "seconds": 2.65
+    },
+    {
+     "sourceTime": 810.7,
+     "measuredHz": 975.544,
+     "correctionCents": 21.6,
+     "sourcePeakDb": -29.8,
+     "seconds": 1.86
+    }
+   ]
+  },
+  {
+   "index": 31,
+   "midi": 84,
+   "note": "C6",
+   "leverMidi": 85,
+   "leverNote": "C#6",
+   "naturals": [
+    "31_C6_rr1.mp3",
+    "31_C6_rr2.mp3"
+   ],
+   "levered": [
+    "31_C6_lever_Cs6_rr1.mp3",
+    "31_C6_lever_Cs6_rr2.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 820.7,
+     "measuredHz": 1032.472,
+     "correctionCents": 23.4,
+     "sourcePeakDb": -21.6,
+     "seconds": 3.61
+    },
+    {
+     "sourceTime": 815.27,
+     "measuredHz": 1032.735,
+     "correctionCents": 22.9,
+     "sourcePeakDb": -22.3,
+     "seconds": 3.95
+    }
+   ]
+  },
+  {
+   "index": 32,
+   "midi": 86,
+   "note": "D6",
+   "leverMidi": 87,
+   "leverNote": "D#6",
+   "naturals": [
+    "32_D6_rr1.mp3",
+    "32_D6_rr2.mp3",
+    "32_D6_rr3.mp3"
+   ],
+   "levered": [
+    "32_D6_lever_Ds6_rr1.mp3",
+    "32_D6_lever_Ds6_rr2.mp3",
+    "32_D6_lever_Ds6_rr3.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 832.495,
+     "measuredHz": 1153.185,
+     "correctionCents": 31.9,
+     "sourcePeakDb": -23.0,
+     "seconds": 2.1
+    },
+    {
+     "sourceTime": 828.745,
+     "measuredHz": 1157.237,
+     "correctionCents": 25.9,
+     "sourcePeakDb": -19.8,
+     "seconds": 2.32
+    },
+    {
+     "sourceTime": 827.045,
+     "measuredHz": 1155.111,
+     "correctionCents": 29.1,
+     "sourcePeakDb": -17.8,
+     "seconds": 1.65
+    }
+   ]
+  },
+  {
+   "index": 33,
+   "midi": 88,
+   "note": "E6",
+   "leverMidi": 89,
+   "leverNote": "F6",
+   "naturals": [
+    "33_E6_rr1.mp3",
+    "33_E6_rr2.mp3"
+   ],
+   "levered": [
+    "33_E6_lever_F6_rr1.mp3",
+    "33_E6_lever_F6_rr2.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 836.64,
+     "measuredHz": 1293.096,
+     "correctionCents": 33.7,
+     "sourcePeakDb": -15.4,
+     "seconds": 3.6
+    },
+    {
+     "sourceTime": 841.885,
+     "measuredHz": 1293.066,
+     "correctionCents": 33.7,
+     "sourcePeakDb": -22.4,
+     "seconds": 3.6
+    }
+   ]
+  },
+  {
+   "index": 34,
+   "midi": 89,
+   "note": "F6",
+   "leverMidi": 90,
+   "leverNote": "F#6",
+   "naturals": [
+    "34_F6_rr1.mp3",
+    "34_F6_rr2.mp3",
+    "34_F6_rr3.mp3"
+   ],
+   "levered": [
+    "34_F6_lever_Fs6_rr1.mp3",
+    "34_F6_lever_Fs6_rr2.mp3",
+    "34_F6_lever_Fs6_rr3.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 853.825,
+     "measuredHz": 1371.36,
+     "correctionCents": 32.0,
+     "sourcePeakDb": -18.7,
+     "seconds": 2.39
+    },
+    {
+     "sourceTime": 848.59,
+     "measuredHz": 1370.984,
+     "correctionCents": 32.4,
+     "sourcePeakDb": -20.0,
+     "seconds": 2.2
+    },
+    {
+     "sourceTime": 847.245,
+     "measuredHz": 1370.858,
+     "correctionCents": 32.6,
+     "sourcePeakDb": -19.6,
+     "seconds": 1.29
+    }
+   ]
+  },
+  {
+   "index": 35,
+   "midi": 91,
+   "note": "G6",
+   "leverMidi": 92,
+   "leverNote": "G#6",
+   "naturals": [
+    "35_G6_rr1.mp3",
+    "35_G6_rr2.mp3"
+   ],
+   "levered": [
+    "35_G6_lever_Gs6_rr1.mp3",
+    "35_G6_lever_Gs6_rr2.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 859.085,
+     "measuredHz": 1534.236,
+     "correctionCents": 37.7,
+     "sourcePeakDb": -16.2,
+     "seconds": 1.77
+    },
+    {
+     "sourceTime": 862.87,
+     "measuredHz": 1534.259,
+     "correctionCents": 37.6,
+     "sourcePeakDb": -15.8,
+     "seconds": 1.59
+    }
+   ]
+  },
+  {
+   "index": 36,
+   "midi": 93,
+   "note": "A6",
+   "leverMidi": 94,
+   "leverNote": "A#6",
+   "naturals": [
+    "36_A6_rr1.mp3",
+    "36_A6_rr2.mp3",
+    "36_A6_rr3.mp3"
+   ],
+   "levered": [
+    "36_A6_lever_As6_rr1.mp3",
+    "36_A6_lever_As6_rr2.mp3",
+    "36_A6_lever_As6_rr3.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 867.825,
+     "measuredHz": 1724.437,
+     "correctionCents": 35.3,
+     "sourcePeakDb": -15.5,
+     "seconds": 2.0
+    },
+    {
+     "sourceTime": 871.675,
+     "measuredHz": 1724.525,
+     "correctionCents": 35.3,
+     "sourcePeakDb": -13.2,
+     "seconds": 2.1
+    },
+    {
+     "sourceTime": 866.17,
+     "measuredHz": 1717.643,
+     "correctionCents": 42.2,
+     "sourcePeakDb": -16.2,
+     "seconds": 1.59
+    }
+   ]
+  },
+  {
+   "index": 37,
+   "midi": 95,
+   "note": "B6",
+   "leverMidi": 96,
+   "leverNote": "C7",
+   "naturals": [
+    "37_B6_rr1.mp3",
+    "37_B6_rr2.mp3"
+   ],
+   "levered": [
+    "37_B6_lever_C7_rr1.mp3",
+    "37_B6_lever_C7_rr2.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 877.595,
+     "measuredHz": 1916.519,
+     "correctionCents": 52.5,
+     "sourcePeakDb": -14.5,
+     "seconds": 1.4
+    },
+    {
+     "sourceTime": 874.495,
+     "measuredHz": 1916.441,
+     "correctionCents": 52.6,
+     "sourcePeakDb": -17.9,
+     "seconds": 1.81
+    }
+   ]
+  },
+  {
+   "index": 38,
+   "midi": 96,
+   "note": "C7",
+   "leverMidi": 97,
+   "leverNote": "C#7",
+   "naturals": [
+    "38_C7_rr1.mp3",
+    "38_C7_rr2.mp3"
+   ],
+   "levered": [
+    "38_C7_lever_Cs7_rr1.mp3",
+    "38_C7_lever_Cs7_rr2.mp3"
+   ],
+   "takes": [
+    {
+     "sourceTime": 884.805,
+     "measuredHz": 2046.975,
+     "correctionCents": 38.5,
+     "sourcePeakDb": -20.9,
+     "seconds": 1.84
+    },
+    {
+     "sourceTime": 881.12,
+     "measuredHz": 2040.12,
+     "correctionCents": 44.3,
+     "sourcePeakDb": -17.8,
+     "seconds": 2.01
+    }
+   ]
+  }
+ ]
+}

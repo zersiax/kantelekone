@@ -1,0 +1,31 @@
+{
+  "title": "Loitsu",
+  "melody": "D3:1/2 D3 E3 E3 F3 A3 E3:1 E3 | G3:1/2 G3 F3 F3 E3 F3 D3:1 D3",
+  "difficulties": [
+    { "name": "Oppipoika", "bpm": 72 },
+    { "name": "Runonlaulaja", "bpm": 92 },
+    { "name": "Tietäjä", "bpm": 116 }
+  ],
+  "difficulty": 1,
+  "beatsPerBar": 5,
+  "countInBeats": 5,
+  "rounds": [
+    { "transpose": 0, "label": "Ensimmäinen kierros" },
+    { "transpose": 0, "label": "Toinen kierros" },
+    { "transpose": 2, "label": "Kolmas kierros: E", "bridgeBeats": 5 }
+  ],
+  "scoring": {
+    "start": 0.35,
+    "hitRateToFill": 0.78,
+    "perfectBonus": 1.3,
+    "nearGain": 0.4,
+    "mistakeCost": 1.5,
+    "missCost": 1.5,
+    "perfectWindow": 0.08,
+    "goodWindow": 0.2,
+    "nearWindow": 0.32
+  },
+  "inputOffset": 0,
+  "video": { "id": "asBHG1ICsdk", "start": 148, "end": 173 },
+  "failSound": "fail.mp3"
+}

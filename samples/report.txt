@@ -1,0 +1,221 @@
+source: 29 Nov at 14-29.m4a
+plucks detected: 175
+kept: 108
+
+per string (kept takes / candidates, measured tuning vs A440):
+   0 G1   4 /  7    -21.9c
+   1 A1   4 / 10    -15.4c
+   2 B1   4 / 10    -38.9c
+   3 C2   2 /  5    -22.2c
+   4 D2   4 / 12    -18.9c
+   5 E2   4 /  7    -11.4c
+   6 F2   2 /  4    -13.7c
+   7 G2   1 /  1     -8.4c
+   8 A2   2 /  7    -21.2c
+   9 B2   3 /  3    -11.6c
+  10 C3   3 /  3    -18.8c
+  11 D3   3 /  5     -6.4c
+  12 E3   3 /  5     -2.9c
+  13 F3   3 / 10    -11.6c
+  14 G3   2 /  9     -5.3c
+  15 A3   4 / 11     -8.3c
+  16 B3   3 /  3     -6.7c
+  17 C4   4 /  5    -26.1c
+  18 D4   2 /  2    -15.3c
+  19 E4   3 /  5     -7.0c
+  20 F4   2 /  2    -21.5c
+  21 G4   3 /  3    -21.4c
+  22 A4   3 /  3     -5.2c
+  23 B4   2 /  2     -5.6c
+  24 C5   4 /  4    -19.7c
+  25 D5   2 /  2    -28.3c
+  26 E5   2 /  2    -22.1c
+  27 F5   3 /  3    -24.4c
+  28 G5   4 /  6    -23.1c
+  29 A5   2 /  2    -18.8c
+  30 B5   2 /  2    -21.4c
+  31 C6   2 /  2    -23.1c
+  32 D6   3 /  3    -29.0c
+  33 E6   2 /  2    -33.7c
+  34 F6   3 /  3    -32.3c
+  35 G6   2 /  3    -37.7c
+  36 A6   3 /  3    -37.6c
+  37 B6   2 /  2    -52.5c
+  38 C7   2 /  2    -41.4c
+
+all takes:
+      1.68s drop A1      57.02Hz  +62.4c drift-48.0 conf0.13 pk -27.5 ring 2.07s  low periodicity 0.13; pitch drift -48c
+      3.75s drop D2      69.92Hz  -84.6c drift -0.5 conf0.24 pk -35.4 ring 2.69s  pitch C#2 -85c is not a string; low periodicity 0.24
+      6.45s drop A2     108.61Hz  -21.9c drift+25.9 conf0.19 pk -22.3 ring 5.18s  low periodicity 0.19; pitch drift +26c
+     11.63s drop G3     196.25Hz   +2.3c drift -6.3 conf0.29 pk -19.7 ring 0.69s  low periodicity 0.29; rings only 0.69s before next sound
+     12.31s drop D3     140.11Hz  -81.1c drift+78.4 conf0.28 pk -23.6 ring 0.10s  too short to measure; pitch C#3 -81c is not a string; low periodicity 0.28; pitch drift +78c; rings only 0.10s before next sound
+     12.42s drop B1      63.10Hz  +37.9c drift-216.9 conf0.32 pk -22.8 ring 0.34s  low periodicity 0.32; pitch drift -217c; rings only 0.34s before next sound
+     12.76s drop G1      42.67Hz -239.4c drift -6.5 conf0.25 pk -40.2 ring 6.80s  pitch F1 -239c is not a string; low periodicity 0.25
+     19.57s drop D2      74.20Hz  +18.4c drift-48.1 conf0.26 pk -19.1 ring 0.12s  too short to measure; low periodicity 0.26; pitch drift -48c; rings only 0.12s before next sound
+     19.68s drop G3     193.68Hz  -20.6c drift+27.6 conf0.08 pk -18.4 ring 0.75s  low periodicity 0.08; pitch drift +28c; rings only 0.75s before next sound
+     20.43s drop F2      90.58Hz  +63.8c drift-48.6 conf0.17 pk -20.6 ring 3.28s  low periodicity 0.17; pitch drift -49c
+     23.71s KEEP G1      48.41Hz  -21.1c drift +2.3 conf0.93 pk -24.8 ring 7.37s  
+     31.09s drop G1      48.53Hz  -16.6c drift -9.5 conf0.84 pk -19.4 ring 3.19s  spare (round-robin full)
+     34.27s drop G1      48.22Hz  -27.9c drift-14.2 conf0.94 pk  -6.2 ring 0.20s  too short to measure; rings only 0.20s before next sound
+     36.76s drop E2      84.42Hz  +41.8c drift+63.9 conf0.17 pk -13.7 ring 0.60s  low periodicity 0.17; pitch drift +64c; rings only 0.60s before next sound
+     37.35s drop F3     177.69Hz  +30.2c drift+28.1 conf0.34 pk -10.9 ring 0.70s  low periodicity 0.34; pitch drift +28c; rings only 0.70s before next sound
+     38.05s drop E2      80.80Hz  -34.1c drift+27.8 conf0.21 pk -16.8 ring 1.54s  low periodicity 0.21; pitch drift +28c; rings only 1.54s before next sound
+     39.59s KEEP G1      48.32Hz  -24.0c drift-10.7 conf0.92 pk -14.7 ring 9.71s  
+     49.31s KEEP G1      48.29Hz  -25.2c drift +0.2 conf0.89 pk -20.2 ring 4.56s  
+     53.87s drop A1      54.54Hz  -14.5c drift -1.2 conf0.80 pk -18.0 ring 3.58s  spare (round-robin full)
+     57.45s KEEP A1      54.53Hz  -14.8c drift -3.6 conf0.60 pk -18.8 ring 4.43s  
+     61.88s drop G3     202.24Hz  +54.3c drift +2.1 conf0.43 pk -28.1 ring 3.12s  low periodicity 0.43
+     65.00s KEEP A1      54.52Hz  -15.1c drift -4.6 conf0.78 pk -21.9 ring 4.45s  
+     69.44s drop A1      54.51Hz  -15.5c drift -4.6 conf0.73 pk -16.7 ring 2.60s  spare (round-robin full)
+     72.04s drop E4     325.06Hz  -24.2c drift+13.3 conf0.41 pk -26.5 ring 1.01s  low periodicity 0.41; rings only 1.01s before next sound
+     73.05s KEEP A1      54.52Hz  -15.3c drift -3.9 conf0.69 pk -16.8 ring 6.12s  
+     79.17s drop B1      60.35Hz  -39.2c drift +0.1 conf0.93 pk -19.4 ring 2.88s  spare (round-robin full)
+     82.06s drop D2      75.59Hz  +50.5c drift+60.3 conf0.49 pk -34.1 ring 1.98s  low periodicity 0.49; pitch drift +60c
+     84.04s KEEP B1      60.42Hz  -37.3c drift -1.9 conf0.87 pk -12.5 ring 5.46s  
+     89.50s drop B1      60.42Hz  -37.4c drift -1.6 conf0.87 pk -11.5 ring 2.06s  spare (round-robin full)
+     91.56s KEEP B1      60.31Hz  -40.3c drift +0.0 conf0.86 pk -15.5 ring 8.26s  
+     99.82s KEEP B1      60.41Hz  -37.7c drift -1.1 conf0.82 pk -15.3 ring 4.28s  
+    104.10s KEEP C2      64.56Hz  -22.6c drift -1.5 conf0.89 pk -16.5 ring 6.01s  
+    110.11s KEEP C2      64.59Hz  -21.8c drift -1.0 conf0.88 pk -15.2 ring12.36s  
+    122.47s KEEP D2      72.72Hz  -16.5c drift -4.0 conf0.85 pk -12.9 ring16.00s  
+    138.48s drop D2      72.75Hz  -15.7c drift +1.0 conf0.83 pk -15.1 ring 1.58s  rings only 1.58s before next sound
+    140.06s drop D2      72.72Hz  -16.5c drift -2.2 conf0.79 pk -17.0 ring 2.27s  spare (round-robin full)
+    142.33s KEEP D2      72.59Hz  -19.6c drift -2.8 conf0.89 pk -17.9 ring 7.46s  
+    149.78s KEEP E2      81.99Hz   -8.9c drift -1.6 conf0.91 pk -13.5 ring 7.98s  
+    157.76s KEEP E2      81.76Hz  -13.6c drift -2.4 conf0.95 pk -29.2 ring 7.03s  
+    164.79s drop D2      72.59Hz  -19.6c drift +0.4 conf0.90 pk -31.5 ring 2.33s  spare (round-robin full)
+    167.12s drop D2      72.50Hz  -21.9c drift +0.3 conf0.78 pk -31.3 ring12.10s  spare (round-robin full)
+    179.22s drop B1      60.30Hz  -40.8c drift +0.2 conf0.85 pk -31.7 ring 1.70s  spare (round-robin full)
+    180.92s drop B1      60.28Hz  -41.4c drift +0.3 conf0.81 pk -27.5 ring 7.12s  spare (round-robin full)
+    188.04s KEEP B1      60.32Hz  -40.2c drift -0.3 conf0.83 pk -25.1 ring 8.20s  
+    196.24s KEEP A1      54.48Hz  -16.3c drift -3.0 conf0.89 pk -23.0 ring13.38s  
+    209.62s KEEP G1      48.51Hz  -17.3c drift +1.5 conf0.84 pk -25.4 ring 6.21s  
+    215.82s KEEP D2      72.57Hz  -20.0c drift -0.6 conf0.92 pk -21.7 ring 6.70s  
+    222.53s KEEP D2      72.59Hz  -19.6c drift +1.7 conf0.92 pk -24.2 ring 5.81s  
+    228.34s KEEP E2      81.90Hz  -10.7c drift -1.6 conf0.92 pk -19.7 ring10.88s  
+    239.22s KEEP E2      81.81Hz  -12.5c drift -1.7 conf0.98 pk -30.8 ring13.42s  
+    252.63s KEEP F2      86.59Hz  -14.2c drift -2.2 conf0.97 pk -23.4 ring10.06s  
+    262.69s KEEP F2      86.64Hz  -13.2c drift -0.3 conf0.97 pk -29.4 ring14.85s  
+    277.54s KEEP G2      97.53Hz   -8.4c drift -1.8 conf0.93 pk -20.4 ring11.41s  
+    288.95s KEEP A2     108.71Hz  -20.4c drift +0.5 conf0.94 pk -22.4 ring 7.99s  
+    296.94s KEEP A2     108.61Hz  -22.0c drift -0.5 conf0.97 pk -28.7 ring 4.98s  
+    301.92s KEEP B2     122.73Hz  -10.5c drift -1.7 conf0.98 pk -20.4 ring 7.42s  
+    309.34s KEEP B2     122.69Hz  -10.9c drift -2.3 conf0.97 pk -17.0 ring 8.49s  
+    317.83s KEEP B2     122.52Hz  -13.3c drift +0.1 conf0.98 pk -28.1 ring 8.38s  
+    326.21s KEEP C3     129.26Hz  -20.7c drift +0.3 conf0.93 pk -27.1 ring 8.11s  
+    334.32s KEEP C3     129.27Hz  -20.5c drift +2.3 conf0.99 pk -26.4 ring 7.66s  
+    342.01s KEEP C3     129.66Hz  -15.3c drift -1.7 conf0.85 pk -12.4 ring 9.07s  
+    351.09s KEEP D3     146.25Hz   -6.8c drift -0.2 conf0.99 pk -25.1 ring 8.31s  
+    359.40s KEEP D3     146.26Hz   -6.8c drift -0.7 conf0.98 pk -26.3 ring 6.61s  
+    366.00s KEEP D3     146.36Hz   -5.6c drift -0.9 conf0.96 pk -16.6 ring10.40s  
+    376.40s KEEP E3     164.51Hz   -3.2c drift +0.0 conf0.98 pk -24.6 ring 9.87s  
+    386.27s KEEP E3     164.53Hz   -3.0c drift -0.4 conf0.97 pk -26.4 ring 6.81s  
+    393.08s KEEP E3     164.57Hz   -2.6c drift +0.0 conf0.97 pk -28.1 ring10.36s  
+    403.44s KEEP F3     173.54Hz  -10.7c drift -1.2 conf0.98 pk -18.1 ring 8.91s  
+    412.36s KEEP F3     173.41Hz  -11.9c drift -0.7 conf0.99 pk -28.3 ring 7.46s  
+    419.81s KEEP F3     173.38Hz  -12.2c drift -2.3 conf0.97 pk -24.7 ring 7.06s  
+    426.88s KEEP G3     195.44Hz   -4.9c drift -0.5 conf1.00 pk -18.5 ring 7.52s  
+    434.39s KEEP G3     195.34Hz   -5.8c drift -0.2 conf1.00 pk -18.1 ring 7.37s  
+    441.76s drop A3     219.04Hz   -7.6c drift +0.1 conf0.99 pk -21.7 ring 1.45s  rings only 1.45s before next sound
+    443.21s DROP A3     218.94Hz   -8.4c drift +2.5 conf0.93 pk -22.8 ring 5.07s    -- excluded: speech over the ring (removed by ear 2026-11-30)
+    448.27s drop E4     335.69Hz  +31.6c drift -9.7 conf0.22 pk -18.5 ring 0.43s  low periodicity 0.22; rings only 0.43s before next sound
+    448.71s drop E3     165.24Hz   +4.4c drift-116.9 conf0.22 pk -22.9 ring 0.25s  too short to measure; low periodicity 0.22; pitch drift -117c; rings only 0.25s before next sound
+    448.96s drop D3     149.54Hz  +31.6c drift+445.2 conf0.66 pk -29.5 ring 0.60s  low periodicity 0.66; pitch drift +445c; rings only 0.60s before next sound
+    449.56s drop A3     214.05Hz  -47.5c drift-10.8 conf0.70 pk -28.7 ring 1.33s  low periodicity 0.70; rings only 1.33s before next sound
+    450.89s drop A3     219.01Hz   -7.8c drift -0.2 conf0.97 pk -20.1 ring 1.74s  spare (round-robin full)
+    452.63s drop A3     218.85Hz   -9.0c drift +1.7 conf0.85 pk -14.0 ring 0.72s  rings only 0.72s before next sound
+    453.36s drop A3     218.99Hz   -8.0c drift -0.9 conf0.95 pk -22.7 ring 0.48s  rings only 0.48s before next sound
+    453.84s drop F3     179.71Hz  +49.8c drift -7.7 conf0.87 pk -15.4 ring 0.22s  too short to measure; rings only 0.22s before next sound
+    455.07s drop A2     109.50Hz   -8.0c drift +0.3 conf0.53 pk -29.1 ring 2.08s  low periodicity 0.53
+    457.14s KEEP A3     219.01Hz   -7.8c drift -0.6 conf0.99 pk -14.3 ring 5.90s  
+    463.05s KEEP A3     218.87Hz   -8.9c drift +0.4 conf1.00 pk -21.7 ring 4.67s  
+    467.72s KEEP A3     218.96Hz   -8.2c drift +0.2 conf0.99 pk -18.2 ring 4.67s  
+    472.39s KEEP B3     245.89Hz   -7.4c drift -3.5 conf0.98 pk -23.6 ring 4.87s  
+    477.25s KEEP B3     246.07Hz   -6.2c drift -0.6 conf0.96 pk -28.8 ring10.98s  
+    488.24s KEEP B3     246.02Hz   -6.5c drift -0.4 conf0.98 pk -29.3 ring 7.45s  
+    495.68s KEEP C4     257.73Hz  -26.0c drift -0.7 conf0.97 pk -22.2 ring 7.20s  
+    502.88s KEEP C4     257.58Hz  -27.0c drift -0.1 conf0.99 pk -26.9 ring 6.26s  
+    509.14s KEEP C4     257.96Hz  -24.4c drift -0.2 conf0.99 pk -22.5 ring23.36s  
+    532.51s KEEP C4     257.56Hz  -27.1c drift -1.1 conf0.99 pk -18.7 ring 6.37s  
+    538.88s KEEP D4     291.12Hz  -15.1c drift +0.7 conf1.00 pk -11.0 ring11.78s  
+    550.66s KEEP D4     291.04Hz  -15.5c drift +0.3 conf1.00 pk -15.4 ring 5.20s  
+    555.86s drop F3     180.42Hz  +56.6c drift+15.5 conf0.33 pk -24.3 ring 1.88s  low periodicity 0.33; pitch drift +16c
+    557.74s drop E2      80.56Hz  -39.2c drift+150.2 conf0.37 pk -18.0 ring 0.25s  too short to measure; low periodicity 0.37; pitch drift +150c; rings only 0.25s before next sound
+    557.99s drop C2      68.03Hz  +68.1c drift-124.0 conf0.31 pk -24.1 ring 0.29s  too short to measure; pitch C#2 +68c is not a string; low periodicity 0.31; pitch drift -124c; rings only 0.29s before next sound
+    558.28s drop G3     204.75Hz  +75.7c drift-43.1 conf0.37 pk -19.5 ring 0.17s  too short to measure; pitch G#3 +76c is not a string; low periodicity 0.37; pitch drift -43c; rings only 0.17s before next sound
+    558.46s drop G6    1596.31Hz  +31.0c drift+50.2 conf0.37 pk -17.8 ring 0.32s  low periodicity 0.37; pitch drift +50c; rings only 0.32s before next sound
+    558.77s drop B1      58.33Hz  -98.4c drift+2429.7 conf0.18 pk -17.1 ring 0.76s  pitch A#1 -98c is not a string; low periodicity 0.18; pitch drift +2430c; rings only 0.76s before next sound
+    559.53s drop A3     212.90Hz  -56.8c drift-178.3 conf0.04 pk -14.8 ring 0.10s  too short to measure; low periodicity 0.04; pitch drift -178c; rings only 0.10s before next sound
+    559.64s drop F3     184.27Hz  +93.2c drift+66.4 conf0.69 pk -15.7 ring 0.14s  too short to measure; pitch F#3 +93c is not a string; low periodicity 0.69; pitch drift +66c; rings only 0.14s before next sound
+    559.77s drop F3     181.80Hz  +69.8c drift-70.5 conf0.61 pk -16.3 ring 1.54s  pitch F#3 +70c is not a string; low periodicity 0.61; pitch drift -70c; rings only 1.54s before next sound
+    561.32s drop G3     192.75Hz  -28.9c drift-100.3 conf0.89 pk -21.4 ring 0.41s  pitch drift -100c; rings only 0.41s before next sound
+    561.73s drop F3     175.29Hz   +6.7c drift+54.5 conf0.61 pk -25.6 ring 0.17s  too short to measure; low periodicity 0.61; pitch drift +55c; rings only 0.17s before next sound
+    561.89s drop G3     185.97Hz  -90.9c drift +5.5 conf0.79 pk -24.1 ring 3.42s  pitch F#3 -91c is not a string
+    565.32s KEEP E4     328.20Hz   -7.5c drift -0.2 conf0.99 pk -23.1 ring 4.63s  
+    569.95s KEEP E4     328.18Hz   -7.6c drift -0.1 conf0.97 pk -24.6 ring11.09s  
+    581.04s drop G3     187.05Hz  -80.9c drift+13.2 conf0.63 pk -18.8 ring 4.12s  pitch F#3 -81c is not a string; low periodicity 0.63
+    585.15s KEEP E4     328.48Hz   -6.0c drift +0.1 conf0.98 pk -30.3 ring10.15s  
+    595.30s KEEP F4     344.93Hz  -21.4c drift -0.2 conf0.99 pk -28.3 ring 7.11s  
+    602.41s KEEP F4     344.88Hz  -21.7c drift -1.0 conf0.99 pk -26.8 ring 5.10s  
+    607.51s KEEP G4     387.22Hz  -21.2c drift -0.4 conf0.99 pk -22.5 ring 6.45s  
+    613.96s KEEP G4     387.19Hz  -21.4c drift -0.3 conf0.99 pk -23.4 ring 4.75s  
+    618.71s KEEP G4     387.15Hz  -21.5c drift -0.1 conf0.99 pk -24.5 ring 4.95s  
+    623.66s KEEP A4     439.63Hz   -1.4c drift -0.1 conf0.99 pk -20.0 ring 5.25s  
+    628.90s KEEP A4     439.07Hz   -3.6c drift -2.1 conf0.98 pk -26.6 ring 5.15s  
+    634.05s KEEP A4     437.31Hz  -10.6c drift -0.4 conf0.98 pk -32.8 ring 7.13s  
+    641.18s KEEP B4     493.09Hz   -2.8c drift +5.6 conf0.99 pk -32.9 ring 3.83s  
+    645.01s KEEP B4     491.52Hz   -8.3c drift +0.9 conf0.98 pk -30.5 ring11.96s  
+    656.97s KEEP C5     516.39Hz  -22.9c drift -1.3 conf0.99 pk -18.1 ring 1.82s  
+    658.79s KEEP C5     518.67Hz  -15.2c drift -1.6 conf0.99 pk -30.3 ring 3.17s  
+    661.96s KEEP C5     516.11Hz  -23.8c drift +0.2 conf0.97 pk -20.3 ring 4.83s  
+    666.79s KEEP C5     518.19Hz  -16.8c drift +7.2 conf0.98 pk -27.2 ring 5.72s  
+    672.52s drop A1      53.44Hz  -49.8c drift-179.4 conf0.44 pk -28.9 ring 1.40s  low periodicity 0.44; pitch drift -179c; rings only 1.40s before next sound
+    673.92s KEEP D5     578.13Hz  -27.3c drift -0.1 conf1.00 pk -16.6 ring 6.88s  
+    680.80s KEEP E5     650.84Hz  -22.2c drift -2.2 conf0.99 pk -17.1 ring 5.93s  
+    686.74s KEEP D5     577.48Hz  -29.3c drift -1.8 conf1.00 pk -29.2 ring 6.78s  
+    693.51s KEEP E5     650.93Hz  -22.0c drift -0.2 conf0.99 pk -19.4 ring 6.86s  
+    700.37s KEEP F5     689.06Hz  -23.4c drift +0.9 conf1.00 pk -25.5 ring 7.07s  
+    707.44s KEEP F5     688.55Hz  -24.7c drift +0.1 conf1.00 pk -24.1 ring 2.26s  
+    709.70s KEEP F5     688.44Hz  -25.0c drift +0.4 conf1.00 pk -26.7 ring 4.34s  
+    714.04s drop G5     774.08Hz  -22.0c drift -0.3 conf1.00 pk -19.1 ring 3.01s  spare (round-robin full)
+    717.05s KEEP G5     773.94Hz  -22.3c drift -0.4 conf1.00 pk -20.4 ring52.48s  
+    769.53s KEEP G5     774.05Hz  -22.1c drift -0.1 conf1.00 pk -17.2 ring 5.44s  
+    774.98s drop G5     774.97Hz  -20.0c drift -0.1 conf1.00 pk -24.9 ring 8.47s  spare (round-robin full)
+    783.45s KEEP G5     773.07Hz  -24.3c drift -5.2 conf1.00 pk -18.7 ring 5.43s  
+    788.88s KEEP G5     773.28Hz  -23.8c drift +0.1 conf1.00 pk -18.7 ring 4.40s  
+    793.28s KEEP A5     870.71Hz  -18.4c drift -1.2 conf1.00 pk -20.5 ring 8.07s  
+    801.36s KEEP A5     870.28Hz  -19.2c drift +2.9 conf1.00 pk -20.9 ring 4.12s  
+    805.48s KEEP B5     975.72Hz  -21.2c drift -0.7 conf1.00 pk -27.0 ring 5.22s  
+    810.70s KEEP B5     975.54Hz  -21.6c drift -0.7 conf1.00 pk -29.8 ring 4.57s  
+    815.27s KEEP C6    1032.73Hz  -22.9c drift -0.7 conf1.00 pk -22.3 ring 5.43s  
+    820.70s KEEP C6    1032.47Hz  -23.4c drift -0.9 conf1.00 pk -21.6 ring 6.34s  
+    827.04s KEEP D6    1155.11Hz  -29.1c drift +1.5 conf0.99 pk -17.8 ring 1.70s  
+    828.75s KEEP D6    1157.24Hz  -25.9c drift +0.1 conf0.99 pk -19.8 ring 3.75s  
+    832.50s KEEP D6    1153.18Hz  -31.9c drift +0.4 conf0.99 pk -23.0 ring 4.14s  
+    836.64s KEEP E6    1293.10Hz  -33.7c drift -0.7 conf1.00 pk -15.4 ring 5.25s  
+    841.88s KEEP E6    1293.07Hz  -33.7c drift -0.3 conf1.00 pk -22.4 ring 5.36s  
+    847.25s KEEP F6    1370.86Hz  -32.6c drift +2.1 conf1.00 pk -19.6 ring 1.34s  
+    848.59s KEEP F6    1370.98Hz  -32.4c drift -0.1 conf1.00 pk -20.0 ring 5.24s  
+    853.83s KEEP F6    1371.36Hz  -32.0c drift -0.2 conf1.00 pk -18.7 ring 5.26s  
+    859.09s KEEP G6    1534.24Hz  -37.7c drift -0.2 conf1.00 pk -16.2 ring 3.79s  
+    862.87s KEEP G6    1534.26Hz  -37.6c drift -0.2 conf1.00 pk -15.8 ring 3.30s  
+    866.17s KEEP A6    1717.64Hz  -42.2c drift +9.1 conf1.00 pk -16.2 ring 1.66s  
+    867.83s KEEP A6    1724.44Hz  -35.3c drift +7.4 conf1.00 pk -15.5 ring 3.85s  
+    871.67s KEEP A6    1724.53Hz  -35.3c drift -0.1 conf1.00 pk -13.2 ring 2.82s  
+    874.50s KEEP B6    1916.44Hz  -52.6c drift +0.2 conf1.00 pk -17.9 ring 3.10s  
+    877.60s KEEP B6    1916.52Hz  -52.5c drift +0.5 conf1.00 pk -14.5 ring 3.52s  
+    881.12s KEEP C7    2040.12Hz  -44.3c drift +5.4 conf0.99 pk -17.8 ring 3.69s  
+    884.80s KEEP C7    2046.97Hz  -38.5c drift +5.3 conf0.99 pk -20.9 ring21.57s  
+    906.38s drop C2      65.46Hz   +1.3c drift -9.7 conf0.80 pk -24.2 ring 3.65s  +23c off this string's other takes
+    910.03s drop D2      73.60Hz   +4.3c drift+41.6 conf0.66 pk -29.9 ring 0.64s  pitch drift +42c; rings only 0.64s before next sound
+    915.40s drop C2      64.54Hz  -23.1c drift -3.6 conf0.42 pk -28.6 ring 0.33s  low periodicity 0.42; rings only 0.33s before next sound
+    915.99s drop F2      85.78Hz  -30.5c drift -1.1 conf0.59 pk -20.3 ring 4.80s  low periodicity 0.59
+    920.79s drop A1      54.48Hz  -16.4c drift +0.4 conf0.42 pk -28.9 ring 0.70s  low periodicity 0.42; rings only 0.70s before next sound
+    921.50s drop C4     258.35Hz  -21.8c drift +0.0 conf0.70 pk -20.4 ring 3.48s  low periodicity 0.70
+    924.98s drop A2     109.42Hz   -9.2c drift-155.1 conf0.59 pk -26.6 ring 0.34s  low periodicity 0.59; pitch drift -155c; rings only 0.34s before next sound
+    927.96s drop A2     110.10Hz   +1.6c drift-104.2 conf0.58 pk -25.5 ring 0.14s  too short to measure; low periodicity 0.58; pitch drift -104c; rings only 0.14s before next sound
+    928.10s drop A3     218.97Hz   -8.1c drift -0.1 conf0.42 pk -21.2 ring 0.35s  low periodicity 0.42; rings only 0.35s before next sound
+    934.24s drop A2     109.38Hz   -9.8c drift -2.1 conf0.45 pk -26.4 ring 1.75s  low periodicity 0.45
+    935.99s drop A1      54.00Hz  -31.7c drift -4.6 conf0.48 pk -20.8 ring 0.16s  too short to measure; low periodicity 0.48; rings only 0.16s before next sound
+    955.11s drop F3     174.55Hz   -0.7c drift-162.5 conf0.67 pk -21.2 ring 0.17s  too short to measure; low periodicity 0.66; pitch drift -162c; rings only 0.17s before next sound
+    955.28s drop E3     165.25Hz   +4.6c drift-17.4 conf0.39 pk -20.3 ring 2.76s  low periodicity 0.39; pitch drift -17c

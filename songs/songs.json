@@ -1,0 +1,38 @@
+[
+  {
+    "id": "tonttu",
+    "title": "Tonttu",
+    "file": "tonttu.mid",
+    "credit": "Sävel: Lyyli Wartiovaara-Kallioniemi (julk. 1945). Sanat: Viktor Rydberg, suom. Valter Juva.",
+    "arrange": {
+      "parts": [
+        {
+          "track": 0,
+          "role": "melody",
+          "transpose": 12,
+          "velocity": 0.95,
+          "position": 0.14
+        },
+        {
+          "track": 1,
+          "role": "accompaniment",
+          "velocity": 0.36,
+          "position": 0.45
+        }
+      ],
+      "accompaniment": {
+        "maxNotes": 3,
+        "bassVelocity": 0.55,
+        "bassBelow": 48,
+        "strum": 0.03,
+        "dedupe": true,
+        "belowMelody": true
+      }
+    }
+  },
+  {
+    "id": "runo",
+    "title": "Runo (testisävelmä)",
+    "file": "runo.json"
+  }
+]

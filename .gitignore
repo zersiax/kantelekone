@@ -1,0 +1,6 @@
+*.m4a
+/15_A3_rr4.mp3
+__pycache__/
+.claude/
+CLAUDE.md
+CLAUDE.local.md
